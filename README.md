@@ -1,4 +1,4 @@
-# Mackenzie O'Brien
+# Mackenzie Arevalo
 
 AI safety researcher and builder at Mac Labs AI.
 
