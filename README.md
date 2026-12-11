@@ -44,7 +44,7 @@ Coming soon: Hugging Face's NeurIPS 2026 paper reproduction hackathon and two Ap
 
 ## GitHub activity
 
-More than **1,000 commits in 2026** across AI engineering, data engineering, research, and developer tooling.
+More than **2,000 commits in 2026** across AI engineering, data engineering, research, and developer tooling.
 
 <div align="center">
 
