@@ -34,7 +34,7 @@ Researching JEPA-style world models for time-series event forecasting in a resea
 
 ## Hackathons
 
-[25 public hackathon projects](https://mso-docs.github.io/mac-portfolio/hackathons/) since August 2025.
+[26 public hackathon projects](https://mso-docs.github.io/mac-portfolio/hackathons/) since August 2025.
 
 **NeurIPS 2026 paper reproductions** ([Reproduce with ML Intern: NeurIPS 2026 papers](https://huggingface.co/Neurips-2026-MLIntern-Repro), Hugging Face). Five submitted reproductions, each with a logbook Space and an interactive explainer:
 
@@ -48,7 +48,7 @@ Also public from the same hackathon: [Explaining Own Computations](https://huggi
 
 **Do Errors in an LLM Threat Profile Become Gaps in a Threat Model?** (participant, [Threat Intelligence & Threat Modelling Hackathon](https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026), Apart Research and SL5). Checks whether errors in an LLM-written threat profile of a publicly attributed actor become wrong gaps when the profile is mapped onto attack vectors against model weights. The report and code are not public yet.
 
-Coming soon: the Apart Research Agent Attribution Hackathon (Dec 11 to 13), as a participant.
+**Control-Topology Inference Under Friction** (participant, Rogue AI: Early Warning & Attribution Hackathon, Track 3: Attribute, Apart Research, December 2026). Can an outside observer infer how an AI agent is overseen from its behavior? Submitted; under infohazard review. Details after review.
 
 ## Links
 
